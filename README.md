@@ -383,11 +383,11 @@ The current version covers the core research pipeline. Planned improvements:
 
 ## Author
 
-**Nikhil Singh**
+**Prashant**
 B.Tech Computer Science (Hons) — GLA University, Mathura (2023–2027)
 
-- GitHub: [@Fauzdarnikhil](https://github.com/Fauzdarnikhil)
-- Email: nikhilsingh1477@gmail.com
+- GitHub: (https://github.com/prashantsorout001)
+- Email: prashantsorout76@gmail.com
 
 ---
 
