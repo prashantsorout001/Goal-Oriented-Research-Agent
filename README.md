@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Goal-Oriented Autonomous Research Agent
 
 > A modular, multi-agent AI research system that mimics a human research assistant — breaking complex goals into structured subtasks, retrieving real-world evidence, storing findings in persistent memory, and synthesizing a professional final report.
@@ -391,3 +392,6 @@ B.Tech Computer Science (Hons) — GLA University, Mathura (2023–2027)
 ---
 
 > Developed as a semester project exploring modular AI agent design, autonomous research pipelines, and production-style backend architecture.
+=======
+# Goal-Oriented-Research-Agent
+>>>>>>> 28272356ff0941a57d93b0b3a7d12efa5254789f
