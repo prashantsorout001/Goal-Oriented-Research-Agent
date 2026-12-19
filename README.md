@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Goal-Oriented Autonomous Research Agent
 
 > A modular, multi-agent AI research system that mimics a human research assistant — breaking complex goals into structured subtasks, retrieving real-world evidence, storing findings in persistent memory, and synthesizing a professional final report.
